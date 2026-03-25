@@ -1,0 +1,3 @@
+[submodule "spatial_agi"]
+	path = spatial_agi
+	url = git@github.com:ahangchen/spatial_agi.git
